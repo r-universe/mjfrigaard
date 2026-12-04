@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/mjfrigaard/mjfrigaard.r-universe.dev
 	branch = HEAD
+[submodule "perfinr"]
+	path = perfinr
+	url = https://github.com/mjfrigaard/perfinr
 [submodule "sap"]
 	path = sap
 	url = https://github.com/mjfrigaard/sap
